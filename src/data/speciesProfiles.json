@@ -1,0 +1,200 @@
+{
+  "川金丝猴": {
+    "speciesName": "川金丝猴",
+    "emoji": "🐒",
+    "baselineActivity": 58,
+    "baselineFeedingPerDay": 12,
+    "baselineSocialPerHour": 3.5,
+    "isNocturnal": false,
+    "activeHours": [8, 18],
+    "rules": {
+      "lowActivity": {
+        "enabled": true,
+        "name": "活动指数异常",
+        "description": "连续3个采样点活动指数低于7日均值40%",
+        "thresholdRatio": 0.4,
+        "consecutivePoints": 3
+      },
+      "noFeeding": {
+        "enabled": true,
+        "name": "进食缺失告警",
+        "description": "日间(08:00-18:00)连续6个采样点无进食标记",
+        "dayStartHour": 8,
+        "dayEndHour": 18,
+        "consecutivePoints": 6
+      },
+      "lowSocial": {
+        "enabled": true,
+        "name": "社交互动低落",
+        "description": "社交互动次数低于该物种7日均值25%",
+        "thresholdRatio": 0.25,
+        "windowHours": 2
+      }
+    }
+  },
+  "东北虎": {
+    "speciesName": "东北虎",
+    "emoji": "🐅",
+    "baselineActivity": 42,
+    "baselineFeedingPerDay": 2,
+    "baselineSocialPerHour": 0.5,
+    "isNocturnal": true,
+    "activeHours": [18, 5],
+    "rules": {
+      "lowActivity": {
+        "enabled": true,
+        "name": "活动指数异常",
+        "description": "连续3个采样点活动指数低于7日均值40%",
+        "thresholdRatio": 0.4,
+        "consecutivePoints": 3
+      },
+      "noFeeding": {
+        "enabled": true,
+        "name": "进食缺失告警",
+        "description": "日间(08:00-18:00)连续6个采样点无进食标记",
+        "dayStartHour": 8,
+        "dayEndHour": 18,
+        "consecutivePoints": 6
+      },
+      "lowSocial": {
+        "enabled": true,
+        "name": "社交互动低落",
+        "description": "社交互动次数低于该物种7日均值25%",
+        "thresholdRatio": 0.25,
+        "windowHours": 4
+      }
+    }
+  },
+  "大熊猫": {
+    "speciesName": "大熊猫",
+    "emoji": "🐼",
+    "baselineActivity": 35,
+    "baselineFeedingPerDay": 8,
+    "baselineSocialPerHour": 1.2,
+    "isNocturnal": false,
+    "activeHours": [7, 20],
+    "rules": {
+      "lowActivity": {
+        "enabled": true,
+        "name": "活动指数异常",
+        "description": "连续3个采样点活动指数低于7日均值40%",
+        "thresholdRatio": 0.4,
+        "consecutivePoints": 3
+      },
+      "noFeeding": {
+        "enabled": true,
+        "name": "进食缺失告警",
+        "description": "日间(08:00-18:00)连续6个采样点无进食标记",
+        "dayStartHour": 8,
+        "dayEndHour": 18,
+        "consecutivePoints": 6
+      },
+      "lowSocial": {
+        "enabled": true,
+        "name": "社交互动低落",
+        "description": "社交互动次数低于该物种7日均值25%",
+        "thresholdRatio": 0.25,
+        "windowHours": 3
+      }
+    }
+  },
+  "小熊猫": {
+    "speciesName": "小熊猫",
+    "emoji": "🦝",
+    "baselineActivity": 52,
+    "baselineFeedingPerDay": 10,
+    "baselineSocialPerHour": 2.8,
+    "isNocturnal": false,
+    "activeHours": [6, 19],
+    "rules": {
+      "lowActivity": {
+        "enabled": true,
+        "name": "活动指数异常",
+        "description": "连续3个采样点活动指数低于7日均值40%",
+        "thresholdRatio": 0.4,
+        "consecutivePoints": 3
+      },
+      "noFeeding": {
+        "enabled": true,
+        "name": "进食缺失告警",
+        "description": "日间(08:00-18:00)连续6个采样点无进食标记",
+        "dayStartHour": 8,
+        "dayEndHour": 18,
+        "consecutivePoints": 6
+      },
+      "lowSocial": {
+        "enabled": true,
+        "name": "社交互动低落",
+        "description": "社交互动次数低于该物种7日均值25%",
+        "thresholdRatio": 0.25,
+        "windowHours": 2
+      }
+    }
+  },
+  "雪豹": {
+    "speciesName": "雪豹",
+    "emoji": "🐆",
+    "baselineActivity": 48,
+    "baselineFeedingPerDay": 1,
+    "baselineSocialPerHour": 0.3,
+    "isNocturnal": true,
+    "activeHours": [17, 6],
+    "rules": {
+      "lowActivity": {
+        "enabled": true,
+        "name": "活动指数异常",
+        "description": "连续3个采样点活动指数低于7日均值40%",
+        "thresholdRatio": 0.4,
+        "consecutivePoints": 3
+      },
+      "noFeeding": {
+        "enabled": false,
+        "name": "进食缺失告警",
+        "description": "日间(08:00-18:00)连续6个采样点无进食标记",
+        "dayStartHour": 8,
+        "dayEndHour": 18,
+        "consecutivePoints": 6
+      },
+      "lowSocial": {
+        "enabled": true,
+        "name": "社交互动低落",
+        "description": "社交互动次数低于该物种7日均值25%",
+        "thresholdRatio": 0.25,
+        "windowHours": 6
+      }
+    }
+  },
+  "羚牛": {
+    "speciesName": "羚牛",
+    "emoji": "🐐",
+    "baselineActivity": 62,
+    "baselineFeedingPerDay": 15,
+    "baselineSocialPerHour": 4.5,
+    "isNocturnal": false,
+    "activeHours": [5, 21],
+    "rules": {
+      "lowActivity": {
+        "enabled": true,
+        "name": "活动指数异常",
+        "description": "连续3个采样点活动指数低于7日均值40%",
+        "thresholdRatio": 0.4,
+        "consecutivePoints": 3
+      },
+      "noFeeding": {
+        "enabled": true,
+        "name": "进食缺失告警",
+        "description": "日间(08:00-18:00)连续6个采样点无进食标记",
+        "dayStartHour": 8,
+        "dayEndHour": 18,
+        "consecutivePoints": 6
+      },
+      "lowSocial": {
+        "enabled": true,
+        "name": "社交互动低落",
+        "description": "社交互动次数低于该物种7日均值25%",
+        "thresholdRatio": 0.25,
+        "windowHours": 2
+      }
+    }
+  }
+}
